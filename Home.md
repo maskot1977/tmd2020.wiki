@@ -6,5 +6,6 @@
 
     * [講義資料](https://nbviewer.jupyter.org/github/maskot1977/tmd2020/blob/main/hyperparameter_tuning.ipynb)
 
+* 第2回「モデルの適用範囲」2021年1月22日(金)19:40～21:10
 
-
+    * [講義資料](https://nbviewer.jupyter.org/github/maskot1977/tmd2020/blob/main/hyper_classification.ipynb)
